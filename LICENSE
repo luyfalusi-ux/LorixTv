@@ -1,0 +1,51 @@
+PROPRIETARY SOFTWARE LICENSE
+
+Copyright (c) 2026 Lorica. All rights reserved.
+
+LorixTV and the source code, object code, design, user interface, graphics,
+branding, documentation, and other materials in this repository (collectively,
+the "Software") are proprietary and confidential to the extent permitted by
+applicable law and are owned by Lorica or its licensors.
+
+1. NO LICENSE GRANTED
+
+Except for the limited rights expressly granted in a separate written
+agreement signed by the copyright owner, no right or license is granted to
+any person to use, reproduce, modify, adapt, translate, publish, distribute,
+sublicense, sell, lease, publicly display, publicly perform, reverse engineer,
+decompile, or create derivative works of the Software.
+
+2. REPOSITORY ACCESS
+
+Making this repository publicly accessible is for viewing and evaluation
+purposes only. Public access does not constitute permission to copy, build,
+install, modify, redistribute, or commercially exploit the Software.
+
+3. THIRD-PARTY COMPONENTS
+
+The Software may include or depend on third-party components that are
+licensed separately. Those components remain subject to their own license
+terms. This license does not override or restrict rights granted by the
+applicable licenses of those third-party components.
+
+4. TRADEMARKS
+
+The LorixTV and Lorica names, logos, and associated branding may not be used
+to imply endorsement or affiliation without prior written permission.
+
+5. NO WARRANTY
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO WARRANTIES OF MERCHANTABILITY, FITNESS
+FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT. TO THE MAXIMUM EXTENT
+PERMITTED BY LAW, THE COPYRIGHT OWNER SHALL NOT BE LIABLE FOR ANY CLAIM,
+DAMAGES, OR OTHER LIABILITY ARISING FROM THE SOFTWARE OR ITS USE.
+
+6. PERMISSIONS AND CONTACT
+
+For permissions not expressly granted above, contact the copyright owner
+through the official project repository:
+https://github.com/luyfalusi-ux/LorixTv
+
+This license is not an open-source license and does not grant rights under
+any open-source license unless a separate notice expressly says otherwise.

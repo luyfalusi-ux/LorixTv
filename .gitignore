@@ -1,0 +1,50 @@
+# Dependencies
+node_modules/
+
+# Build and release artifacts
+dist/
+release/
+*.exe
+*.msi
+*.blockmap
+latest.yml
+
+# Logs and runtime data
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+*.log
+logs/
+
+# Environment files and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.p12
+*.pfx
+*.key
+secrets/
+
+# Local application data and caches
+.cache/
+.cache-loader/
+.tmp/
+tmp/
+temp/
+coverage/
+.nyc_output/
+
+# Editor and operating-system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Electron / packaging intermediates
+*.asar
+*.unpacked/
+
